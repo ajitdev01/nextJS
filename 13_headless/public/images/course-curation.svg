@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Exhibition & Art Curation">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0B0D"/>
+      <stop offset="55%" stop-color="#141417"/>
+      <stop offset="100%" stop-color="#1C1C22"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="48%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5D77A"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7B1F"/>
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#29292E" stroke-width="0.6" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <g opacity="0.92">
+      <rect x="120" y="95" width="560" height="410" fill="none" stroke="#29292E" stroke-width="1.5"/>
+      <rect x="175" y="140" width="95" height="320" fill="#141417" stroke="#D4AF37" stroke-opacity="0.45"/>
+      <rect x="300" y="170" width="95" height="290" fill="url(#goldSoft)" stroke="url(#gold)" stroke-width="1.4"/>
+      <rect x="425" y="170" width="95" height="290" fill="#141417" stroke="#D4AF37" stroke-opacity="0.45"/>
+      <rect x="550" y="140" width="80" height="320" fill="#141417" stroke="#D4AF37" stroke-opacity="0.3"/>
+      <line x1="120" y1="140" x2="680" y2="140" stroke="#D4AF37" stroke-opacity="0.35"/>
+      <circle cx="347" cy="250" r="22" fill="url(#gold)"/>
+    </g>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D4AF37" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="56" y="534" fill="#D4AF37" font-family="Georgia, serif" font-size="13" letter-spacing="3">CURATORIAL STUDIES</text>
+  <text x="56" y="558" fill="#F5F5F0" font-family="Georgia, serif" font-size="22">Exhibition & Art Curation</text>
+</svg>

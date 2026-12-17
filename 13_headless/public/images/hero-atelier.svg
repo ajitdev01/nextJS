@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Dev On Flagship Salon">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0B0D"/>
+      <stop offset="55%" stop-color="#141417"/>
+      <stop offset="100%" stop-color="#1C1C22"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="52%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0B0B0D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5D77A"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A7B1F"/>
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#29292E" stroke-width="0.6" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <g opacity="0.9">
+      <rect x="110" y="90" width="580" height="420" fill="none" stroke="#D4AF37" stroke-opacity="0.28" stroke-width="1.2"/>
+      <path d="M220 510 V270 A180 180 0 0 1 580 270 V510" fill="none" stroke="url(#gold)" stroke-width="2"/>
+      <path d="M275 510 V285 A125 125 0 0 1 525 285 V510" fill="url(#goldSoft)" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="400" cy="255" r="76" fill="none" stroke="#F5D77A" stroke-opacity="0.7" stroke-width="1.4"/>
+      <circle cx="400" cy="255" r="24" fill="url(#gold)" opacity="0.85"/>
+      <line x1="110" y1="255" x2="690" y2="255" stroke="#D4AF37" stroke-opacity="0.22" stroke-dasharray="4 6"/>
+      <line x1="400" y1="60" x2="400" y2="540" stroke="#D4AF37" stroke-opacity="0.22" stroke-dasharray="4 6"/>
+    </g>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D4AF37" stroke-opacity="0.2" stroke-width="1"/>
+  <text x="56" y="534" fill="#D4AF37" font-family="Georgia, serif" font-size="13" letter-spacing="3">ATELIER ARCHITECTURE</text>
+  <text x="56" y="558" fill="#F5F5F0" font-family="Georgia, serif" font-size="22">Dev On Flagship Salon</text>
+</svg>
